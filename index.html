@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy 4 Months, Rannu!</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Page 1: Landing -->
+    <div class="container" id="page1">
+        <h1>Good morning cutu 💕</h1>
+        <p>Do you know what day it is today?</p>
+        <button onclick="nextPage('page2')">Yes</button>
+        <button onclick="nextPage('page2')">No</button>
+    </div>
+
+    <!-- Page 2: Anniversary Reveal -->
+    <div class="container" id="page2" style="display:none;">
+        <h1>IT'S OUR 120 DAY ANNIVERSARY BABY 🎉</h1>
+        <p>We’ve been together for 4 whole months… wohooooo! 🥳</p>
+        <button onclick="nextPage('page3')">Next</button>
+    </div>
+
+    <!-- Page 3: Kiss -->
+    <div class="container" id="page3" style="display:none;">
+        <h1>Do you want a kiss? 😘</h1>
+        <button onclick="playKiss()">YES</button>
+    </div>
+
+    <!-- Page 4: Letter -->
+    <div class="container" id="page4" style="display:none;">
+        <h1>💌 A Letter for You</h1>
+        <p>
+        Rannu, 💌<br><br>
+
+        It’s been <b>120 days</b> since we started dating — and I wish we get to date for at least <b>4,015 more days</b> ✨ and then get married, hehe 💍💖. Even from a couple thousand kilometers away 🌍, you turn the ordinary parts of my day into things I actually look forward to — your messages 💬, your laugh 😂, the tiny ways you make me smile without even trying 😊.<br><br>
+
+        I miss you in the small moments 🕒: on a random afternoon when I want to send you a dumb meme 🤭, at night when I wish I could hear your voice 🎧, and every time something good happens and I want you there to celebrate 🥳. The distance hasn’t made my feelings smaller — if anything it’s made them clearer ❤️. You’re everything I didn’t know I needed and everything I want to hold on to forever 🤞💕.<br><br>
+
+        ilysm 🥺❤️. And please — stop doubting yourself for fuck’s sake 😤. You’re amazing 🌟. You’re smart 🧠. You’re really pretty 😍… and really hot 🔥 and sexy 😘.<br><br>
+
+        Happy <b>120 days</b>, baby 🎉. Here’s to thousands more dumb memes 🤪, late-night talks 🌙, and stupid little plans we’ll actually make happen someday 🫶.<br><br>
+
+        All my love,<br>
+        Achal Shaurya ❤️
+        </p>
+    </div>
+
+    <audio id="kissAudio" src="kiss.mp3"></audio>
+
+    <script src="script.js"></script>
+</body>
+</html>
